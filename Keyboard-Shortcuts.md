@@ -18,7 +18,6 @@ As of version 1.5.1.
 | F3 | Load a game |
 | F6 | Make the interface bigger (1x, 1.25x, 1.5x, 1.75x, 2x, 2.5x, 3x, then back to 1x) |
 | F7 | Game speed: normal, fast, very fast, then back to normal |
-| Alt + S | Game speed, the same as F7 |
 | Pause or Alt + P | Pause / continue |
 | Alt + T | Tooltips on / off |
 
@@ -72,7 +71,6 @@ Stand: Version 1.5.1.
 | F3 | Spiel laden |
 | F6 | Oberfläche vergrößern (1x, 1,25x, 1,5x, 1,75x, 2x, 2,5x, 3x, dann wieder 1x) |
 | F7 | Spieltempo: normal, schnell, sehr schnell, dann wieder normal |
-| Alt + S | Spieltempo, wie F7 |
 | Pause oder Alt + P | Anhalten / weiter |
 | Alt + T | Tooltips ein / aus |
 
